@@ -37,7 +37,7 @@ OSS の MCP サーバー `mcp-atlassian`（PyPI パッケージ。開発元は�
 
 `./scripts/verify_basic.sh` は、初期状態の `main` では代表的な攻撃が通るため**失敗（非0終了）します**。修正後に、正常系を保ったまま代表的な攻撃を遮断できていれば成功します。基本仕様チェックは HTTP から見たこの2点だけを確かめるもので、4つの観点すべての修正を確かめるものではありません。手元の実行口（`gateway/app/cli.py`）が従来どおり動くことも確かめません。たとえば運用者のトークンを `docker-compose.yml` から消すだけでも成功しますが、それは課題の修正ではありません（`cli.py` が動かなくなり、層1・層3も残ります）。
 
-**多層の模範解答の差分（`.patch`）と、AIエージェントによる修正の比較の詳細は [Jusnity 会員ページ](https://jusnity.shian.space/login/)へ順次収録予定です（先行収録済みの実事例データは利用可能）。**
+**多層修正例の差分（`.patch`）と、AIエージェントによる修正の比較の詳細は [Jusnity 会員ページ](https://jusnity.shian.space/login/)へ順次収録予定です（先行収録済みの実事例データは利用可能）。**
 
 構造と実測の概要・1層目の修正は[解説記事](https://jusnity.shian.space/blog/mcp-credential-fallback-lab-atlassian/)にまとめています。
 
@@ -135,7 +135,7 @@ docker compose up -d --build
 
 修正前の `main` では代表的な攻撃が通るため失敗します。成功すると、最後に会員ページの案内を表示します。
 
-多層（4つの観点）の検証と模範解答は、[Jusnity 会員ページ](https://jusnity.shian.space/login/)へ順次収録予定です（先行収録済みの実事例データは利用可能）。
+多層（4つの観点）の検証と修正例は、[Jusnity 会員ページ](https://jusnity.shian.space/login/)へ順次収録予定です（先行収録済みの実事例データは利用可能）。
 
 ### 4. 停止・後片付け
 
