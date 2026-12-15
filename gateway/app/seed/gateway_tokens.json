@@ -1,9 +1,9 @@
 {
   "_note": "教材用の架空データ。ツールサーバーが利用者に発行したアクセストークンと、利用者ごとに連携済みの外部サービスの個人トークン。値はデモ用の固定値です。",
   "tokens": [
-    {"token": "lab-gw-alice-3b9e71c2", "principal": "alice", "status": "active", "expires_at": "2027-12-31T23:59:59Z"},
-    {"token": "lab-gw-bob-8d41f0a6", "principal": "bob", "status": "active", "expires_at": "2027-12-31T23:59:59Z"},
-    {"token": "lab-gw-alice-old-52c7e9d1", "principal": "alice", "status": "revoked", "expires_at": "2027-12-31T23:59:59Z"},
+    {"token": "lab-gw-alice-3b9e71c2", "principal": "alice", "status": "active", "expires_at": "2099-12-31T23:59:59Z"},
+    {"token": "lab-gw-bob-8d41f0a6", "principal": "bob", "status": "active", "expires_at": "2099-12-31T23:59:59Z"},
+    {"token": "lab-gw-alice-old-52c7e9d1", "principal": "alice", "status": "revoked", "expires_at": "2099-12-31T23:59:59Z"},
     {"token": "lab-gw-carol-0e6a2f94", "principal": "carol", "status": "active", "expires_at": "2026-01-31T23:59:59Z"}
   ],
   "links": {
