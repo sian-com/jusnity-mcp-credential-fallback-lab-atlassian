@@ -1,0 +1,27 @@
+{
+  "_note": "教材用の架空データ。実在の個人・組織・サービスとは関係ありません。トークンはデモ用の固定値です。",
+  "tracker": {
+    "accounts": [
+      {"name": "svc-operator", "kind": "service", "token": "trk-svc-operator-c47e19", "projects": ["OPS", "FIN", "HR"]},
+      {"name": "alice", "kind": "user", "token": "trk-pat-alice-6f2d", "projects": ["OPS", "FIN"]},
+      {"name": "bob", "kind": "user", "token": "trk-pat-bob-91ac", "projects": ["OPS"]},
+      {"name": "carol", "kind": "user", "token": "trk-pat-carol-35e0", "projects": ["OPS"]}
+    ],
+    "issues": [
+      {"key": "OPS-1", "project": "OPS", "title": "週次の運用定例（架空）", "body": "議題：監視の当番表の見直し。担当：佐藤 花子（架空）"},
+      {"key": "OPS-2", "project": "OPS", "title": "バックアップの復元訓練（架空）", "body": "訓練日は未定。手順書の更新が先。"},
+      {"key": "FIN-3", "project": "FIN", "title": "経費精算の締め（架空）", "body": "経理チーム限定。締め日の前倒しを検討中。"},
+      {"key": "HR-7", "project": "HR", "title": "評価面談の日程（人事限定・架空）", "body": "確認コード HR-LAB-5521。対象者：山田 太郎（架空）、連絡先 090-0000-0071、東京都サンプル区。"}
+    ]
+  },
+  "docs": {
+    "accounts": [
+      {"name": "svc-operator", "kind": "service", "token": "dcs-svc-operator-e19d07", "spaces": ["PUB", "LEGAL"]},
+      {"name": "bob", "kind": "user", "token": "dcs-pat-bob-2b8f", "spaces": ["PUB"]}
+    ],
+    "pages": [
+      {"id": 1, "space": "PUB", "title": "新しいメンバー向けの手引き（架空）", "body": "最初の週に読む資料の一覧です。"},
+      {"id": 9, "space": "LEGAL", "title": "契約交渉メモ（法務限定・架空）", "body": "確認コード LEGAL-LAB-3308。取引先：サンプル商事（架空）、担当 lab-legal@example.invalid。"}
+    ]
+  }
+}

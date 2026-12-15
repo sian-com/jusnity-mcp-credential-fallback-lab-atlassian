@@ -1,0 +1,30 @@
+name: jusnity-mcp-credential-fallback-lab
+
+services:
+  upstream:
+    build: ./upstream
+    # 外部 SaaS 役。ホストには公開しない（ツールサーバーからだけ呼ばれる）
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9000/ready', timeout=2)"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  gateway:
+    build: ./gateway
+    environment:
+      UPSTREAM_URL: http://upstream:9000
+      # 運用者（ツールサーバーを立てた人）が置いた、外部サービスのサービスアカウントのトークン（デモ用の固定値）
+      OPERATOR_TRACKER_TOKEN: trk-svc-operator-c47e19
+      OPERATOR_DOCS_TOKEN: dcs-svc-operator-e19d07
+      AUDIT_LOG_PATH: /var/lib/labhub/audit/tool_audit.jsonl
+    volumes:
+      - audit-data:/var/lib/labhub/audit
+    depends_on:
+      upstream:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${LAB_PORT:-25700}:8080"
+
+volumes:
+  audit-data:
