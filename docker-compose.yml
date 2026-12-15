@@ -1,4 +1,4 @@
-name: jusnity-mcp-credential-fallback-lab
+name: jusnity-mcp-credential-fallback-lab-main
 
 services:
   upstream:
